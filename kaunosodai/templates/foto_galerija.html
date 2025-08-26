@@ -1,0 +1,28 @@
+{% extends "layout4.html" %}
+{% load static %}
+
+{% block style %}
+        <link href="{% static 'css/foto_galerija.css'%}" rel="stylesheet"/>
+{% endblock %}
+{% block layout %}
+    <div class="row" id="rownews">
+        <div><h1 id="F" >FOTO GALERIJA</h1></div>
+        <div class="col-sm-1 hidden-xs"></div>
+        <div class="col-sm-8  col-xs-12" style="display:absolute">
+        {% for naujiena in naujienos %}
+        <div class="new">
+            <a href="galerija/{{naujiena.id}}" class="new">
+                    <h3 class="antraste">{{ naujiena.antraste }}</h3>
+                    <h5 class="data">{{naujiena.data}}</h5>
+                    <div class="row" style="margin:0px;">
+                        <img class="col-sm-4 a" src="{{naujiena.nuotraukos.0}}" style="padding-left:0px;"/>
+                        <img class="col-sm-4 a hidden-xs" src="{{naujiena.nuotraukos.1}}" style="padding-left:0px;"/>
+                        <img class="col-sm-4 a hidden-xs" src="{{naujiena.nuotraukos.2}}" style="padding-left:0px;"/>
+                    </div>
+                </a>
+            </div>
+        {% endfor %}
+        </div>
+        <div class="col-sm-3 hidden-xs"></div>
+    </div>
+{% endblock %}

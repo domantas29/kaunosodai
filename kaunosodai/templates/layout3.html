@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        {% block style %}
+        {% endblock %}
+        <title>Kauno susivienijimas "SODAI"</title>
+        <meta charset="UTF-8">
+        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Varela+Round&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <link href="/static/menuicon.css" rel="stylesheet">
+        <link href="/static/layout.css" rel="stylesheet">
+    </head>
+    <body class="lt" id="body"  oncontextmenu="return false;">
+        <div class="row" id="menur">
+            <div class="col-xs-12" id="menudiv">
+                <div class="row" id="menurow">
+
+
+                <div class="col-xs-2 col-sm-4" id="menucol" style="display:flex">
+                    <div class="col-sm-3 hidden-xs"></div>
+                </div>
+
+
+                    <div class="col-sm-4 col-xs-8">
+                            <!--title-->
+                            <div><h6 id="menutitle2">KAUNO SUSIVIENIJIMAS</h6></div>
+                            <div  style="height:3vh;"><h1 id="menutitle">S<img src="/static/apple.png" alt="O" style="width:5.5vh; padding-bottom:2.5vh"/>DAI</h1></div>
+                        </div>
+                    <div class="col-sm-4 col-xs-2"></div>
+                </div>
+            </div>
+        </div>
+
+        {% block contents %}
+        {% endblock %}
+
+
+    </body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        {% block style %}
+        {% endblock %}
+        <title>Kauno susivienijimas "SODAI"</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="/static/menuicon.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    </head>
+    <body class="lt" id="body">
+        <div class="row" id="menur">
+            <div class="col-sm-12" id="menudiv">
+                <div class="row" id="menurow">
+                    {% block menuicon %}
+                    {% endblock %}
+                    <div class="col-sm-4">
+                            <!--title-->
+                            <div><h1 id="menutitle">S<img src="/static/apple.png" alt="O" width="34px"style="padding-bottom:12px"/>DAI</h1></div>
+                            <div><h6 id="menutitle2">KAUNO SUSIVIENIJIMAS</h6></div>
+                        </div>
+                    <div class="col-sm-4" id></div>
+                </div>
+            </div>
+        </div>
+
+
+
+        {% block contents %}
+        {% endblock %}
+
+
+    </body>
+</html>

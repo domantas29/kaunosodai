@@ -1,0 +1,21 @@
+{% extends "layout4.html" %}
+{% load static %}
+{% block style %}
+<link href="{% static 'css/uzduoti.css' %}" rel="stylesheet"/>
+{% endblock %}
+
+{% block layout %}
+<div><h1 id="uz1">UŽDUOKITE KLAUSIMĄ</h1></div>
+<div><h2 id="uz2">ATSAKYMAI TEIKIAMI PRISIJUNGIME NURODYTU EL. PAŠTU IR/ARBA SVETAINĖJE (KLAUSIMŲ SKILTYJE)</h2></div>
+<div class="row" style="margin-top:50px;">
+    <div class="col-sm-4"></div>
+    <div class="col-sm-4" >
+        <form width="100%" method="post">
+            {% csrf_token %}
+            <textarea autofocus id="klausimas" name="klausimas" placeholder="Klausimas"></textarea>
+            <input type="submit" id="submit" class="submit1" name="submit" value="Pateikti">
+        </form>
+    </div>
+    <div class="col-sm-4"></div>
+</div>
+{% endblock %}

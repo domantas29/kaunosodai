@@ -1,0 +1,53 @@
+{% extends "naujiena_layout.html" %}
+
+{% block antrastes %}
+<div class="titlenews" >{{antraste[0][0]}}</div>
+{% endblock antrastes%}
+
+{% block datos %}
+<h4 class="datenews">{{data1[0][0]}}</h4>
+{% endblock datos %}
+
+{% block santraukos %}
+<div class="textnews"> {{santrauka[0][0]}}</div>
+{% endblock santraukos %}
+
+{% block nuotraukos %}
+{% for nuotrauka in nuotraukos %}
+    <img src="{{nuotrauka[0]}}" class="image virsutine" width="100%" style="display:block"/>
+{% endfor %}
+{% endblock nuotraukos %}
+
+{% block tekstas %}
+{% if nuotraukos | length >2 %}
+    <p class='p'><div>{{pastraipos[0][0] |safe}}</div></p>
+
+    <div class="col-sm-6" style="padding:0px">
+        <div id="linenews"></div>
+        <a href="{{slider}}">
+            <h4 id="titlelinenews">FOTO GALERIJA</h4>
+            <div class="row">
+                <img src="/{{nuotraukos[0][0]}}" class="col-sm-11 image" width="100%" style=" display:block"/>
+                <div class="col-sm-1" style=" padding:0px;" ></div>
+            </div>
+            <div class="row" style="margin-top:5%">
+                <img src="/{{nuotraukos[1][0]}}" class="col-sm-5 image" width="100%" style=" padding-right:0px; display:block"/>
+                <div class="col-sm-1" style=" padding:0px;" ></div>
+                <img src="/{{nuotraukos[2][0]}}" class="col-sm-5 image" width="100%" style=" padding-left:0px; display:block"/>
+                <div class="col-sm-1" style=" padding:0px;" ></div>
+            </div>
+        </a>
+    </div>
+    {% for pastraipa in pastraipos %}
+        {% if loop.index>1 %}
+            <p class='p'><div>{{pastraipa[0] |safe}}</div></p>
+        {% endif %}
+    {% endfor %}
+{% else %}
+    {% for pastraipa in pastraipos %}
+        <p class='p'><div>
+            {{pastraipa[0] |safe}}
+        </div></p>
+    {% endfor %}
+{% endif %}
+{% endblock %}

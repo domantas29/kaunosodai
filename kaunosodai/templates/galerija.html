@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Varela+Round&display=swap" rel="stylesheet">
+    <title>Swiper Horizontal Slider</title>
+    <script src="/static/slider.js"></script>
+
+    <!-- Include Swiper Stylesheet -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css">
+
+    <style>
+        /* Basic styling for the swiper */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color:#1B3022;
+        }
+
+        .swiper {
+            width: 100%;
+            height: 100vh;
+            position: relative;  /* Position for close button */
+        }
+
+        .swiper-slide {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .swiper-slide img {
+            width: 60%;  /* Image width */
+            height: auto;
+        }
+
+        /* Close button (X) styling */
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            font-size: 30px;
+            font-weight: bold;
+            background-color: transparent;
+            border: none;
+            cursor: pointer;
+            z-index: 9999; /* Ensure it's clickable */
+        }
+    </style>
+</head>
+<body>
+    <img id="image" src="/static/rotation.png" style="display:none;    height:100%; width:100%;"/>
+    <!-- Swiper Container -->
+    <div class="swiper">
+        <!-- Close button (X) -->
+        <button class="close-btn" style="font-family:'Patrick Hand',serif; color:#B10F2E;" onclick="closeGallery()">X</button>
+
+        <!-- Wrapper for slides -->
+        <div class="swiper-wrapper">
+            {% for nuotrauka in nuotraukos%}
+            <div class="swiper-slide"><img src="{{nuotrauka}}"></div>
+            {% endfor %}
+        </div>
+
+        <!-- Pagination (dots) -->
+        <div class="swiper-pagination" style="color:#F6FEDB;"></div>
+
+        <!-- Navigation Arrows -->
+        <div class="swiper-button-prev" style="color:#B10F2E;"></div>
+        <div class="swiper-button-next" style="color:#B10F2E;"></div>
+
+        <!-- Scrollbar -->
+        <div class="swiper-scrollbar"></div>
+    </div>
+
+    <!-- Include Swiper JS -->
+    <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+
+    <script>
+        // Initialize Swiper
+        const swiper = new Swiper('.swiper', {
+            // Enable Swiper modules
+            direction: 'horizontal',  // Horizontal sliding
+            loop: true,  // Enable infinite looping
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true  // Enable clicking on the dots
+            },
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev'
+            },
+            scrollbar: {
+                el: '.swiper-scrollbar',
+                draggable: true  // Make the scrollbar draggable
+            }
+        });
+
+        // Function to close the gallery and return to the previous page
+        function closeGallery() {
+            console.log("Close button clicked!");  // Debugging line to check if the function is called
+            window.history.back();  // Go back to the previous page in the browser's history
+        }
+    </script>
+</body>
+</html>

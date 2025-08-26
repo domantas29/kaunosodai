@@ -1,0 +1,49 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Kauno susivienijimas "SODAI"</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Varela+Round&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+        <link href="{% static 'css/layout.css' %}" rel="stylesheet">
+        <link href="{% static 'css/index2.css' %}" rel="stylesheet">
+        <link href="{% static 'css/index3.css' %}" rel="stylesheet">
+        <script src="{% static 'js/fotoindex.js' %}"></script>
+    </head>
+    <body class="lt" id="body">
+        <div class="row" style="margin:0px;">
+            <div class="col-sm-12" style="position:relative; padding:0px; height:100vh;">
+                <div id="nuotraukos"></div>
+                <div class="row" id="tr">
+                    <div class="col-sm-1 col-xs-3"></div>
+                    <div class="col-xs-6 col-sm-10" id="tr2" style="padding-right:0px;">
+                        <div id="tablerow">
+                            <a class=" td href col-sm col-xs-12" href="/skiltis/pranesimai" >PRANEŠIMAI</a>
+                            <a class="td col-sm href col-xs-12" href="/skiltis/renginiai" >RENGINIAI</a>
+                            <a class="td href col-sm col-xs-12" href="/skiltis/spaudoje" >SPAUDOJE</a>
+                            <a class="td href col-sm col-xs-12" href="/skiltis/klausimai" >KLAUSIMAI</a>
+                            <a class="td href col-sm col-xs-12"  href="/skiltis/teises_aktai" >TEISĖS AKTAI</a>
+                            <a class="td href col-sm col-xs-12" href="/apie_mus" >APIE MUS</a>
+                        </div>
+                    </div>
+                    <div class="col-sm-1 col-xs-3"></div>
+                </div>
+                </div>
+            </div>
+            <div class="row" id="titlerow"style="height:1px">
+                <div class="col-sm-12" style=" padding:0px; transform:translateY(-50%)">
+                    <div id="indextitle">KAUNO SUSIVIENIJIMAS</div>
+                <div id="indextitle2">S<img id="obuoliukas" src="{% static 'img/apple.png' %}" alt="O"/>DAI</div>
+            </div>
+            </div>
+            <div id="inforow">
+                <div class="indextitle3">+37037313058 </div>
+                <div class="indextitle3">susivienijimas@kaunosodai.lt </div>
+                <div class="indextitle3">Savanorių pr. 304 - 2, LT - 49453, Kaunas</div>
+            </div>
+        </div>
+    </body>
+</html>

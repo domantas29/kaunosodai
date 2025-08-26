@@ -1,0 +1,27 @@
+{% extends "layout4.html" %}
+{% load static %}
+
+{% block style %}
+<link href="{% static 'css/index.css' %}" rel="stylesheet"/>
+<link href="{% static 'css/admin.css' %}" rel="stylesheet">
+<link href="{% static 'css/layout.css' %}" rel="stylesheet">
+{% endblock %}
+
+
+{% block layout %}
+<div class="row" >
+    <div class="col-sm-4 col-xs-1"></div>
+    <div class="col-sm-4 col-xs-10" >
+        <div><h1 id="d" style="font-family:'Patrick Hand',serif; text-align:center; color:#FF8811;">PAMIRŠOTE SLAPTAŽODĮ?</h1></div>
+        <form width="100%" method="post">
+            {% csrf_token %}
+            <input type="email" autofocus id="username" name="pastas" placeholder="El. paštas">
+            <input type="submit" id="submit" name="submit" value="Pateikti">
+        </form>
+        <div id="rp">
+        <a href="/prisijungimas"  style=" color:white"><h2>PRISIJUNGIMAS<h2></a>
+    </div>
+    </div>
+    <div class="col-sm-4 col-xs-1"></div>
+</div>
+{% endblock %}

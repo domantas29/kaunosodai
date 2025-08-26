@@ -1,0 +1,26 @@
+.d
+{
+    margin-top:2vw;
+}
+@media screen and (max-width:768px)
+{
+    .apietitle
+    {
+        font-size:7vw;
+        text-align:center;
+    }
+    .textnews2
+    {
+        font-size:5vw;
+        text-align:center;
+    }
+    .datenews2,.datenews3
+    {
+        font-size:5vw;
+        text-align:center;
+    }
+    .datenews2
+    {
+        margin-bottom:3vh;
+    }
+}

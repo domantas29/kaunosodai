@@ -1,0 +1,108 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+    <head>
+        {% block style %}
+        {% endblock %}
+        <title>Kauno susivienijimas "SODAI"</title>
+        <meta charset="UTF-8">
+        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Varela+Round&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <link href="{% static 'css/menuicon.css'%}" rel="stylesheet">
+        <link href="{% static 'css/layout.css'%}" rel="stylesheet">
+        <script async src="https://cse.google.com/cse.js?cx=e691f24fb5c994e47"></script>
+    </head>
+    <body class="lt" id="body"  oncontextmenu="return false;">
+        <div class="row" id="menur">
+            <div class="col-xs-12" id="menudiv">
+                <div class="row" id="menurow">
+
+
+                <div class="col-xs-2 col-sm-4" id="menucol" style="display:flex">
+                    <div class="col-sm-3 hidden-xs"></div>
+                    <div class="col-xs-6" id="menuicon">
+                    <!--menuicon-->
+                    <div class="box">
+                        <div class="menubar menubar1"></div>
+                        <div class="menubar menubar2"></div>
+                        <div class="menubar menubar3"></div>
+                    </div>
+                    <h3 id="menuword" class="hidden-xs">MENIU</h3>
+                    </div>
+                </div>
+
+
+                    <div class="col-sm-4 col-xs-8">
+                            <!--title-->
+                            <div><h6 id="menutitle2">KAUNO SUSIVIENIJIMAS</h6></div>
+                            <div  style="height:3vh;"><h1 id="menutitle">S<img src="{% static 'img/apple.png'%}" alt="O" style="width:5.5vh; padding-bottom:2.5vh"/>DAI</h1></div>
+                        </div>
+                    <div class="col-sm-4 col-xs-2" id="searchcol">
+                        <div class="col-sm-3 hidden-xs"></div>
+                        <div class="col-sm-6 col-xs-12" id="menuicon2" style="padding-right:30px"><h3 id="menuword" class="hidden-xs">PAIEŠKA&nbsp;</h3> <img src="{% static 'img/paieska.png'%}" id="box2"/></div>
+                        <div class="col-sm-3 hidden-xs"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="menuscreen">
+            <div class="col-xs-4 col-sm-12" style="padding:0px">
+                <div class="row" id="menuscreenrow">
+                    <div class=" col-xs-12">
+                        <div class=" naujienos menuscreentt ttt col-xs-12" style="width:auto" id="naujienosmenu">NAUJIENOS</div>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t renginiai menuscreentt href hrefkl col-xs-12" style="width:auto"  id="renginiaimenu" href="/pranesimai">Pranešimai</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t renginiai menuscreentt href hrefkl col-xs-12" style="width:auto" id="renginiaimenu" href="/renginiai">Renginiai</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t spaudoje menuscreentt href hrefkl col-xs-12" style="width:auto" id="spaudojemenu" href="/spaudoje">Spaudoje</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t spaudoje menuscreentt href hrefkl col-xs-12" style="width:auto" id="spaudojemenu" href="/teises_aktai">Teisės aktai</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-4 col-sm-12" style="padding:0px">
+                <div class="row" id="menuscreenrow2">
+                    <div class=" col-xs-12">
+                        <div class=" dokumentai menuscreentt ttt col-xs-12" style="width:auto" id="dokumentaimenu">KLAUSIMAI</div>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t teisesaktaiirjuprotokolai menuscreentt href hrefkl col-xs-12" style="width:auto" href="/klausimai" id="teisesaktaiirjuprotokolaimenu">Klausimai</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t kreipimaisi menuscreentt href hrefkl col-xs-12" style="width:auto" href="/uzduoti_klausima" id="kreipimaisimenu">Užduokite klausimą</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-xs-4 col-sm-12" style="padding:0px">
+                <div class="row" id="menuscreenrow3">
+                    <div class=" col-xs-12">
+                        <div class=" kita menuscreentt ttt col-xs-12" style="width:auto" id="kitamenu">KITA</div>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t titulinis menuscreentt href hrefkl col-xs-12" style="width:auto" id="titulinismenu" href="/">Titulinis</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t href hrefkl fotogalerija menuscreentt col-xs-12" style="width:auto" id="fotogalerijamenu" href="/foto_galerija">Foto galerija</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t href hrefkl rasos menuscreentt col-xs-12" style="width:auto" id="rasosmenu" href="/dokumentai">Dokumentai</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <a class="t href hrefkl apiemus menuscreentt col-xs-12" style="width:auto" id="apiemusmenu" href="/apie_mus">Apie mus</a>
+                        <div class=" | menuscreentt hidden-xs">|</div>
+                        <form method="post">
+                            <input  type="submit" class="t atsijungti href hrefkl apiemus menuscreentt col-xs-12" style="background-color: rgba(255, 255, 255, 0);  border-style:none; width:auto" id="apiemusmenu" name="atsijungti" value={{jungti}} />
+                        </form>
+                    </div>
+                </div>
+            </div>
+            </div>
+        <div class="menuscreen" id="menuscreen2">
+            <div class="hidden-xs col-sm-4"></div>
+            <div class="col-xs-12 col-sm-4"><div class="gcse-search"></div></div>
+            <div class="hidden-xs col-sm-4"></div>
+        </div>
+        {% block contents %}
+        {% endblock %}
+
+
+    </body>
+</html>

@@ -1,0 +1,47 @@
+.antraste
+{
+    font-family:"Patrick Hand",serif;
+    color:#FF8811;
+    margin-top:2vh;
+    font-size:3vw;
+}
+.data
+{
+    font-family:"Patrick Hand",serif;
+    color:white;
+    margin-top:1vw;
+    margin-bottom:1vw;
+    font-size:2vw;
+}
+.a
+{
+    width:100%;
+    padding-left:0px;
+}
+.new
+{
+    padding-top:50px;
+}
+#F
+{
+    font-family:'Patrick Hand',serif;
+     margin-top:2vh;
+     text-align:center;
+     font-size:4vw;
+     color:#FF8811;
+}
+@media screen and (max-width:768px)
+{
+    .antraste
+    {
+        font-size:8vw;
+    }
+    .data
+    {
+        font-size:6vw;
+    }
+    #F
+    {
+        font-size:10vw;
+    }
+}

@@ -1,0 +1,29 @@
+{% extends "layout4.html" %}
+{% load static %}
+
+{% block style %}
+<link href="{% static 'css/index.css' %}" rel="stylesheet"/>
+<link href="{% static 'css/admin.css' %}" rel="stylesheet">
+<link href="{% static 'css/layout.css' %}" rel="stylesheet">
+{% endblock %}
+
+{% block layout %}
+<div class="row" >
+    <div class="col-sm-4 col-xs-1"></div>
+    <div class="col-sm-4 col-xs-10" >
+        <div><h2 id="d2" style="font-family:'Patrick Hand',serif; text-align:center; color:white;">Prisijunkite arba registruokitės norėdami pasiekti teisės aktus ir užduoti klausimus</h2></div>
+        <div><h1 id="d" style="font-family:'Patrick Hand',serif; text-align:center; color:#FF8811;">PRISIJUNGIMAS</h1></div>
+        <form width="100%" method="post">
+            {% csrf_token %}
+            <input type="email" autofocus id="username" name="pastas" placeholder="El. paštas">
+            <input type="password" autocomplete="off" id="password" name="slaptazodis" placeholder="Slaptažodis">
+            <input type="submit" id="submit" name="submit" value="Prisijungti">
+        </form>
+        <div id="rp">
+        <a href="/registracija"  style=" color:white"><h2>REGISTRACIJA<h2></a>
+        <a href="/naujas_slaptazodis" style=" color:white"><h2>PAMIRŠAU SLAPTAŽODĮ<h2></a>
+    </div>
+    </div>
+    <div class="col-sm-4 col-xs-1"></div>
+</div>
+{% endblock %}

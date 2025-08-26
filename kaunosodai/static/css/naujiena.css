@@ -1,0 +1,102 @@
+.titlenews
+{
+    padding-left:15px;
+}
+
+.nuorodos
+{
+    color:#FF8811;
+}
+#row
+{
+    margin-top:5vh;
+}
+
+
+#tr2
+{
+    padding-left: 10px;
+}
+.text
+{
+    font-family:"Patrick Hand",serif;
+    color:white;
+    font-size:2vw;
+    margin-top:5vh;
+    margin-bottom:5vh;
+    text-align:left;
+}
+.p
+{
+    margin-bottom:2vh;
+}
+#slide {
+    width: 100%;
+    overflow: hidden;
+    /* Don't set height here, let it grow naturally */
+}
+
+#slidehref {
+    display: block;
+    width: 100%;
+}
+.virsutine {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+}
+#slide
+{
+    transition: transform 0.5s ease;
+    align-items: center;
+    display:flex;
+    overflow:hidden;
+}
+.image
+{
+    width: 100%;      /* Ensures each image takes up full width of the slider container */
+    flex-shrink: 0;   /* Prevents images from shrinking */
+    height: auto;
+}
+#slidehref
+{
+    transition: transform 0.5s ease;
+    align-items: center;
+    display:flex;
+    overflow:hidden;
+}
+.textnews
+{
+    color:#FF8811;
+    font-size:2vw;
+}
+#mobile_antraste
+{
+        margin:0px;
+}
+@media screen and (max-width:768px)
+{
+    .text
+    {
+        font-size:6vw;
+    }
+    .textnews
+    {
+        font-size:6vw !important;
+    }
+    .titlenews
+    {
+        font-size:7vw !important;
+        padding-left:0px;
+    }
+    #mobile_antraste
+    {
+        padding-left:15px;
+        margin-bottom:15px;
+    }
+    #tr2
+    {
+        padding-left:0px;
+    }
+}

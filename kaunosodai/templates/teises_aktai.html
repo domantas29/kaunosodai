@@ -1,0 +1,20 @@
+{% extends "layout1.html" %}
+
+
+    {% block style %}
+    <link href="/static/index.css" rel="stylesheet"/>
+    <script src="/static/index.js"></script>
+    {% endblock %}
+
+
+
+    {% block contents %}
+            {% for antraste in antrastes %}
+            <div class="new">
+                <a href="{{nuorodos[loop.index0][0]}}">
+                <h1 class="titlenews">{{antrastes[loop.index0][0]}}</h1>
+                <h5 class="datenews">{{datos[loop.index0][0]}}</h5>
+                </a>
+            </div>
+            {% endfor %}
+    {% endblock %}

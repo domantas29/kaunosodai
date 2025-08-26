@@ -1,0 +1,17 @@
+{% extends "layout2.html" %}
+
+{% block style %}
+<link href="/static/uzduoti.css" rel="stylesheet"/>
+<script src="/static/index.js"></script>
+{% endblock %}
+
+{% block contents %}
+<div class="row" style="margin-top:50px;">
+    <div><h1 id="aciuuz" >{{info}}</h1></div>
+    <div style=" display: flex; justify-content: center;">
+        <form id="form1" method="post">
+            <input type="submit" id="submit" name="submit" value="{{mygtukas}}">
+        </form>
+    </div>
+</div>
+{% endblock %}

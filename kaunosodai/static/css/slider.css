@@ -1,0 +1,25 @@
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%; /* Optional: full viewport height */
+    margin: auto;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 30%; /* Optional: scales image */
+    margin: 0 auto;
+    height:auto;
+    margin-top:5%;
+}
+#image
+{
+    position:relative;
+    height:100%;
+    width:100%;
+    filter:brightness(80%);
+    z-index:100;
+    display:none;
+}

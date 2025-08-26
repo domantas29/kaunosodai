@@ -1,0 +1,17 @@
+{% extends "layout4.html" %}
+{% load static %}
+{% block style %}
+<link href="{% static 'css/admin.css' %}" rel="stylesheet">
+{% endblock %}
+{% block layout %}
+<h1 style="font-family:'Brush Script' , cursive; text-align:center;">{{zinute}}</h1>
+{% if mygtukas %}
+<div class="row">
+    <div class="col-sm-4 hidden-xs"></div>
+    <div class="col-sm-4 col-xs-12">
+        <button onclick="history.back()" type="submit" style="display: flex; align-items: center; justify-content: center;" id="submit">{{mygtukas}}</button>
+    </div>
+    <div class="col-sm-4 hidden-xs"></div>
+</div>
+{% endif %}
+{% endblock %}

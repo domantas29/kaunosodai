@@ -1,0 +1,131 @@
+html,body
+{
+    overflow:hidden;
+}
+#indextitle
+{
+    color:white;
+    font-family:"Patrick Hand",serif;
+    font-size:2.5vw;
+    text-align:center;
+}
+#indextitle2
+{
+    color:white;
+    font-family:"Patrick Hand",serif;
+    font-size:5vw;
+    text-align:center
+}
+.indextitle3
+{
+    color:white;
+    font-family:"Patrick Hand",serif;
+    font-size:5vw;
+    font-size:1.1vw;
+    text-align:center
+}
+#titlerow
+{
+    width:100%;
+    position:absolute;
+    top:50%;
+    margin:0px;
+}
+#obuoliukas
+{
+    width:4.5vw;
+    padding-bottom:4.5vh;
+}
+#tablerow
+{
+    display:flex;
+}
+#inforow
+{
+    width:100%;
+    position:absolute;
+    bottom:2%;
+}
+
+#tr
+{
+    height:5vw;
+    position:absolute;
+    width:100vw;
+    display:flex;
+    top:2%
+}
+@media screen and (max-width:768px)
+{
+    #titlerow
+    {
+        top:15dvh;
+    }
+    #indextitle
+    {
+        font-size:5vw;
+    }
+    #indextitle2
+    {
+        font-size:10vw;
+    }
+    #obuoliukas
+    {
+        width:8vw;
+        padding-bottom:4vw;
+    }
+    #tablerow
+    {
+        display:block;
+    }
+    #tr
+    {
+        height:66vw;
+        top:60dvh;
+        transform:translateY(-50%);
+    }
+    .td
+    {
+        margin-bottom:3vw;
+        font-size:4vw;
+    }
+    #inforow
+    {
+        bottom:2vw;
+    }
+    .indextitle3
+    {
+        font-size:2vw;
+    }
+}
+
+@media screen and (max-width:450px)
+{
+    #obuoliukas
+    {
+        width:13vw;
+        padding-bottom:5vw;
+    }
+    #tr
+    {
+        height:66vw;
+        top:50dvh;
+        transform:translateY(-50%);
+    }
+    .td
+    {
+        font-size:7vw;
+    }
+    #indextitle
+    {
+        font-size:9vw;
+    }
+    #indextitle2
+    {
+        font-size:17vw;
+    }
+    .indextitle3
+    {
+        font-size:4vw;
+    }
+}

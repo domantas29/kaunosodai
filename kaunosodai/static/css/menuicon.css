@@ -1,0 +1,71 @@
+@import url(
+'https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+.menubar {
+	height: 0.8vh;
+	width: 7vh;
+	background-color: white;
+	border-radius: 10px;
+	margin: 0.6vh;
+	transition: 0.7s;
+}
+
+
+.box {
+	height: 6vh;
+	width: 9vh;
+	border: none;
+	border-radius: 20px;
+	padding-top: 1vh;
+	box-shadow: none;
+
+}
+#box2 {
+	height: 5vh;
+	width: 5vh;
+	border: none;
+	padding-top: 0vh;
+	box-shadow: none;
+
+}
+.box1 {
+	display: flex;
+	align-items: left;
+	height: 100vh;
+	flex-direction: column;
+	font-family:"Patrick Hand",serif;
+}
+
+h1 {
+	color: white;
+}
+#menucol, #menuicon,#menuicon2
+{
+	height:18vh;
+}
+@media screen and (max-width:768px)
+{
+	.menubar {
+		height: 0.5vh;
+		width: 5vh;
+		border-radius: 10px;
+		margin: 0.5vh;
+		transition: 0.7s;
+	}
+	.box
+	{
+		height: 4vh;
+		width: 6vh;
+		border: none;
+		border-radius: 20px;
+		padding-top: 1.2vh;
+		box-shadow: none;
+	}
+	#box2
+	{
+		position:absolute;
+		right:30px;
+		height: 4vh;
+		width: 4vh;
+	}
+}

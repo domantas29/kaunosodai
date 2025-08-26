@@ -1,0 +1,73 @@
+{% extends "layout2.html" %}
+
+
+{% block style %}
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Varela+Round&display=swap" rel="stylesheet">
+<link href="/static/index.css" rel="stylesheet">
+<link href="/static/menuicon.css" rel="stylesheet">
+<link href="/static/naujiena.css" rel="stylesheet">
+<script src="/static/index.js"></script>
+<script src="/static/naujiena.js"></script>
+{% endblock %}
+
+{% block contents %}
+    <div class="row" id="row">
+        <div class="col-sm-1 hidden-xs"></div>
+        <div class="col-sm-10 col-xs-12">
+            {% block antrastes %}
+            {% endblock %}
+
+
+            <div class="col-sm-7">
+                {% block datos %}
+                {% endblock %}
+
+                {% block santraukos %}
+                {% endblock %}
+
+
+                <div id="slide" width="100%">
+                    <a href="{{slider}}" id="slidehref" width="100%">
+                        {% block nuotraukos %}
+                        {% endblock %}
+                    </a>
+                </div>
+                <div class="text">
+                {% block tekstas %}
+                {% endblock %}
+                </div>
+
+
+
+
+
+
+        </div>
+            <div class="col-sm-1 hidden-xs"></div>
+            <div class="col-sm-4 hidden-xs" style="margin-top:4vh;">
+            <div id="linenews"></div>
+            <h4 id="titlelinenews">NAUJAUSI ĮVYKIAI</h4>
+            <!--newestnews-->
+            {% for naujiena in naujausios_naujienos %}
+                <div class="newestnew">
+                    <a href="naujiena-{{naujiena.id}}"><div class="textnews linenews">{{naujiena.antraste}}</div>
+                    <h5 class="datenews">{{naujiena.data}}</h5></a>
+                </div>
+            {% endfor %}
+
+
+            <div id="linenews"></div>
+            <h4 id="titlelinenews">POPULIARIAUSIOS NAUJIENOS</h4>
+            <!--popularnews-->
+            {% for naujiena in pop_naujienos %}
+                <div class="newestnew">
+                    <a href="naujiena-{{naujiena.id}}"><div class="textnews linenews">{{naujiena.antraste}}</div>
+                    <h5 class="datenews">{{naujiena.perziuros}}</h5></a>
+                </div>
+            {% endfor %}
+
+
+        <div class="col-sm-1 hidden-xs"></div>
+    </div>
+    </div>
+{% endblock %}

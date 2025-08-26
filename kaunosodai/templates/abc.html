@@ -1,0 +1,24 @@
+{% extends "layout.html" %}
+
+
+{% block style %}
+<link href="/static/admin.css" rel="stylesheet">
+{% endblock %}
+
+{% block menuicon %}
+<div class="col-sm-4"></div>
+{% endblock %}
+
+{% block contents %}
+<div class="row" style="margin-top:50px;">
+    <div class="col-sm-4"></div>
+    <div class="col-sm-4" >
+        <form width="100%" method="post">
+            <input type="text" autofocus id="username" name="username" placeholder="Administratoriaus vardas">
+            <input type="password" autocomplete="off" id="password" name="password" placeholder="Slaptažodis">
+            <input type="submit" id="submit" name="submit" value="Pateikti">
+        </form>
+    </div>
+    <div class="col-sm-4"></div>
+</div>
+{% endblock %}

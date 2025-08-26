@@ -1,0 +1,42 @@
+{% extends "layout4.html" %}
+{% block layout %}
+    {% block skiltys %}
+    {% endblock %}
+    {% block antraste %}
+    {% endblock %}
+    <div class="row" id="rownews">
+        <div class="col-sm-1 hidden-xs"></div>
+        <div class="col-sm-6 col-xs-12">
+            {% block contents %}
+            {% endblock %}
+        </div>
+        <div class="col-sm-1 hidden-xs"></div>
+        <div class="col-sm-3 hidden-xs">
+            {% block uzduoti_klausima %}
+            {% endblock %}
+            <!--newestnews-->
+            <div style="display:none" id="uzduoti_klausima">
+            <div id="linenews"></div>
+            <a class="href hrefkl" href="/uzduoti_klausima"><h4 id="titlelinenews" style="color:white;">UŽDUOKITE KLAUSIMĄ ČIA</h4></a>
+            </div>
+            <div id="linenews"></div>
+            <h4 id="titlelinenews">NAUJAUSI ĮVYKIAI</h4>
+            {% for naujiena in naujausios_naujienos %}
+                <div class="newestnew">
+                    <a href="/naujiena/{{naujiena.id}}"><div class="textnews2 linenews2">{{naujiena.antraste}}</div>
+                    <h5 class="datenews2">{{naujiena.data}}</h5></a>
+                </div>
+            {% endfor %}
+            <div id="linenews"></div>
+            <h4 id="titlelinenews">POPULIARIAUSIOS NAUJIENOS</h4>
+            <!--popularnews-->
+            {% for naujiena in pop_naujienos %}
+                <div class="newestnew">
+                    <a href="/naujiena/{{naujiena.id}}"><div class="textnews2 linenews2">{{naujiena.antraste}}</div>
+                    <h5 class="datenews2">{{naujiena.perziuros}} perž.</h5></a>
+                </div>
+            {% endfor %}
+        </div>
+        <div class="col-sm-1 hidden-xs"></div>
+    </div>
+{% endblock %}
